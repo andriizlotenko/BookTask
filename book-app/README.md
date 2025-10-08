@@ -1,5 +1,7 @@
 # AddressBook Component Diagram
 
+```mermaid
+
 graph TD
 App --> AddressBook
 
@@ -44,7 +46,7 @@ handleAddOrEdit --> phone
 handleAddOrEdit --> errors
 handleAddOrEdit --> editId
 
-undefined
+```
 
 Data Flow:
 
